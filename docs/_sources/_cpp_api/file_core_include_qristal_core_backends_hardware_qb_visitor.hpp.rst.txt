@@ -1,0 +1,67 @@
+
+.. _file_core_include_qristal_core_backends_hardware_qb_visitor.hpp:
+
+File visitor.hpp
+================
+
+|exhale_lsh| :ref:`Parent directory <dir_core_include_qristal_core_backends_hardware_qb>` (``core/include/qristal/core/backends/hardware/qb``)
+
+.. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
+
+
+.. contents:: Contents
+   :local:
+   :backlinks: none
+
+Definition (``core/include/qristal/core/backends/hardware/qb/visitor.hpp``)
+---------------------------------------------------------------------------
+
+
+
+
+
+
+Includes
+--------
+
+
+- ``AllGateVisitor.hpp``
+
+- ``CommonGates.hpp``
+
+- ``memory``
+
+- ``nlohmann/json.hpp``
+
+- ``sstream``
+
+- ``xacc.hpp``
+
+
+
+Included By
+-----------
+
+
+- :ref:`file_core_include_qristal_core_backends_hardware_qb_visitor_ACZ.hpp`
+
+- :ref:`file_core_include_qristal_core_backends_hardware_qb_visitor_CZ.hpp`
+
+
+
+
+Namespaces
+----------
+
+
+- :ref:`namespace_xacc`
+
+- :ref:`namespace_xacc__quantum`
+
+
+Classes
+-------
+
+
+- :ref:`exhale_class_classxacc_1_1quantum_1_1visitor`
+

@@ -27,7 +27,7 @@
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Class qb_qpu" href="classxacc_1_1quantum_1_1qb__qpu.html" />
+    <link rel="next" title="Class qdk" href="classxacc_1_1quantum_1_1qdk.html" />
     <link rel="prev" title="Class VQEE" href="classqristal_1_1vqee_1_1VQEE.html" /> 
 </head>
 
@@ -109,8 +109,10 @@
 <li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1NLO.html">Class NLO</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1VQEE.html">Class VQEE</a></li>
 <li class="toctree-l4 current"><a class="current reference internal" href="#">Class VqeOpt</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__qpu.html">Class qb_qpu</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__visitor.html">Class qb_visitor</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1qdk.html">Class qdk</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor.html">Class visitor</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__ACZ.html">Class visitor_ACZ</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__CZ.html">Class visitor_CZ</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="library_root.html#enums">Enums</a></li>
@@ -170,7 +172,7 @@
 <dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N7qristal4vqee6VqeOptE">
 <span id="_CPPv3N7qristal4vqee6VqeOptE"></span><span id="_CPPv2N7qristal4vqee6VqeOptE"></span><span id="qristal::vqee::VqeOpt"></span><span class="target" id="classqristal_1_1vqee_1_1VqeOpt"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">VqeOpt</span></span></span><a class="headerlink" href="#_CPPv4N7qristal4vqee6VqeOptE" title="Permalink to this definition"></a><br /></dt>
-<dd><p>Selection of classical optimisation algorithms and associated hyperparameters. Override <a class="reference internal" href="#classqristal_1_1vqee_1_1VqeOpt_1a86a26dd79c64f56e477e5716216a8d42"><span class="std std-ref">get()</span></a> in a derived class and provide a definition that validates the relevant hyperparameters there. </p>
+<dd><p>Selection of classical optimisation algorithms and associated hyperparameters. Override <a class="reference internal" href="#classqristal_1_1vqee_1_1VqeOpt_1a3c48def51b9aef1fc689967acaabc64c"><span class="std std-ref">get()</span></a> in a derived class and provide a definition that validates the relevant hyperparameters there. </p>
 <p>Additional hyperparameters ie “extra options” should be stored in the YAML::Node member [m_node_] </p>
 <p>Subclassed by <a class="reference internal" href="classqristal_1_1vqee_1_1AdamMLP.html#classqristal_1_1vqee_1_1AdamMLP"><span class="std std-ref">qristal::vqee::AdamMLP</span></a>, <a class="reference internal" href="classqristal_1_1vqee_1_1CmaesMLP.html#classqristal_1_1vqee_1_1CmaesMLP"><span class="std std-ref">qristal::vqee::CmaesMLP</span></a>, <a class="reference internal" href="classqristal_1_1vqee_1_1LbfgsMLP.html#classqristal_1_1vqee_1_1LbfgsMLP"><span class="std std-ref">qristal::vqee::LbfgsMLP</span></a>, <a class="reference internal" href="classqristal_1_1vqee_1_1NLO.html#classqristal_1_1vqee_1_1NLO"><span class="std std-ref">qristal::vqee::NLO</span></a></p>
 <div class="breathe-sectiondef docutils container">
@@ -195,7 +197,7 @@
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N7qristal4vqee6VqeOpt3getEv">
-<span id="_CPPv3N7qristal4vqee6VqeOpt3getEv"></span><span id="_CPPv2N7qristal4vqee6VqeOpt3getEv"></span><span id="qristal::vqee::VqeOpt::get"></span><span class="target" id="classqristal_1_1vqee_1_1VqeOpt_1a86a26dd79c64f56e477e5716216a8d42"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">shared_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">xacc</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Optimizer</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7qristal4vqee6VqeOpt3getEv" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N7qristal4vqee6VqeOpt3getEv"></span><span id="_CPPv2N7qristal4vqee6VqeOpt3getEv"></span><span id="qristal::vqee::VqeOpt::get"></span><span class="target" id="classqristal_1_1vqee_1_1VqeOpt_1a3c48def51b9aef1fc689967acaabc64c"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">shared_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">xacc</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Optimizer</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7qristal4vqee6VqeOpt3getEv" title="Permalink to this definition"></a><br /></dt>
 <dd><p>Getters. </p>
 </dd></dl>
 
@@ -269,7 +271,7 @@
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="classqristal_1_1vqee_1_1VQEE.html" class="btn btn-neutral float-left" title="Class VQEE" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="classxacc_1_1quantum_1_1qb__qpu.html" class="btn btn-neutral float-right" title="Class qb_qpu" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="classxacc_1_1quantum_1_1qdk.html" class="btn btn-neutral float-right" title="Class qdk" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

@@ -1,0 +1,14 @@
+.. _exhale_function_namespaceqristal_1af433874b21f6e3bb6f9aac4e6b983861:
+
+Function qristal::execute_on_qb_hardware
+========================================
+
+- Defined in :ref:`file_core_include_qristal_core_backends_hardware_qb_qdk.hpp`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: qristal::execute_on_qb_hardware(std::shared_ptr<xacc::quantum::qdk>, std::shared_ptr<xacc::AcceleratorBuffer>, std::shared_ptr<xacc::CompositeInstruction>&, bool, bool)
+   :project: My Project

@@ -116,8 +116,10 @@
 <li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1NLO.html">Class NLO</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1VQEE.html">Class VQEE</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1VqeOpt.html">Class VqeOpt</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__qpu.html">Class qb_qpu</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__visitor.html">Class qb_visitor</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1qdk.html">Class qdk</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor.html">Class visitor</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__ACZ.html">Class visitor_ACZ</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__CZ.html">Class visitor_CZ</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="#enums">Enums</a><ul>
@@ -128,37 +130,37 @@
 <li class="toctree-l3"><a class="reference internal" href="#functions">Functions</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="function_emulator_8hpp_1aaa8323809b05568a3f75b76eca97c5b7.html">Function emulator_built_with_cuda</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_emulator_8hpp_1a832ddfffd686829905846c26ac967d11.html">Function emulator_initialize</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_emulator_8hpp_1af683f73f51f7fad07c44b5583d2060b7.html">Function get_emulator_noise_model</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a487d72f94356a43f8efee9c2b34943d8.html">Function qristal::create_circuit_optimizer_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1abbbd7e3f01265e0e33a2801252dc0a53.html">Function qristal::create_commute_through_multis_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a02c16ea9f8d031bd5bbf5c1d3c1970dc.html">Function qristal::create_decompose_swap_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a2d2285d01e059fcd4a8c90d67b106743.html">Function qristal::create_decompose_ZX_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a7558c8a4b20f4998486bf1d809094875.html">Function qristal::create_initial_state_simplify_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1ab84e7009dac394c6989cb9f130e42b08.html">Function qristal::create_noise_aware_placement_pass(const noise_aware_placement_config&amp;)</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1aacdb0d9acd9238a42d95dc7007316c40.html">Function qristal::create_noise_aware_placement_pass(std::shared_ptr&lt;xacc::Accelerator&gt;)</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1ac864c8d9dcb9a05b398212c020d7d478.html">Function qristal::create_optimise_cliffords_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1ad08a9faa73b37279f1ead13be8093bab.html">Function qristal::create_optimise_post_routing_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a81c3d19fd2682239bbd9249c69ec6dc0.html">Function qristal::create_peephole_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1ad1a81d44b9dc71792af64f54992bbdd0.html">Function qristal::create_rebase_to_clifford_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a2a6ed3a4cfa3d0d8ec4b7f69367450c6.html">Function qristal::create_remove_redundancies_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a0baf91cdb7c9f783fd63527beff58027.html">Function qristal::create_swap_placement_pass(const std::vector&lt;std::pair&lt;int, int&gt;&gt;&amp;)</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a31fc03cfe90a3f44fcc5605b219258f9.html">Function qristal::create_swap_placement_pass(std::shared_ptr&lt;xacc::Accelerator&gt;)</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a6b0c9fffff783343143a33f0214f08d2.html">Function qristal::create_two_qubit_squash_pass</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a9a73e5108b4c5918f2b1c0f22be34d08.html">Function qristal::execute_on_qb_hardware</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_emulator_8hpp_1adfaff34883361f2dd62b27550bac36fe.html">Function get_emulator_noise_model</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a25c8bec252abb54a785117a93efcc789.html">Function qristal::create_circuit_optimizer_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a5ec100f2b4fe812def85438236872f02.html">Function qristal::create_commute_through_multis_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1aead9720b2d95a57b2dc39424ddc9c64d.html">Function qristal::create_decompose_swap_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1afbe251bff9868ec73b65b5c9624c7f48.html">Function qristal::create_decompose_ZX_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a90f03c5a631a262eed975e2e4acf90dd.html">Function qristal::create_initial_state_simplify_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a717e4729da81e7d44b1180889a7c3fac.html">Function qristal::create_noise_aware_placement_pass(const noise_aware_placement_config&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1aa13e379a0c2cb8df6223c9a145b37c59.html">Function qristal::create_noise_aware_placement_pass(std::shared_ptr&lt;xacc::Accelerator&gt;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a2ae73c58378780bd78e317bab3c07a32.html">Function qristal::create_optimise_cliffords_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a35775679e393575b18d35db8cc9582a5.html">Function qristal::create_optimise_post_routing_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a69841193d5b7e6bd134ff73fd9ae0b6d.html">Function qristal::create_peephole_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a33219fda6da905d8cbf8106ae42d0c1a.html">Function qristal::create_rebase_to_clifford_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a933afc036cea2f09756ee761909d7624.html">Function qristal::create_remove_redundancies_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a2d39d534b08204042c939ff913e8922c.html">Function qristal::create_swap_placement_pass(const std::vector&lt;std::pair&lt;int, int&gt;&gt;&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a0c7414393b53cd595f315c59da514626.html">Function qristal::create_swap_placement_pass(std::shared_ptr&lt;xacc::Accelerator&gt;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a3cf3918fcbcb2c559fb2c5336f6b637e.html">Function qristal::create_two_qubit_squash_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1af433874b21f6e3bb6f9aac4e6b983861.html">Function qristal::execute_on_qb_hardware</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1ac874ad8148f207717824721aba620e4c.html">Function qristal::load_cudaq_backend</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1accdcb2d78f78b9b243e35aee35dd35da.html">Function qristal::uniqueBitsQD</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_namespaceqristal_1a4b5d78bb0bdf8b9a6181a926070e2af6.html">Function qristal::uniqueBitsQD</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1a475f7114f7c5c98ba342d80ad493f0ef.html">Function qristal::vqee::ansatzToString</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1ad57e6a55d85f5b8a454fdeb8c00f4cd8.html">Function qristal::vqee::ASWAP_Ansatz</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1a00e9c2eba208fcb4fd182ccf7559589b.html">Function qristal::vqee::ASWAP_Ansatz</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1a479faad80a0991c55869b018674d2947.html">Function qristal::vqee::getEnumFromName</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1a1a957616b0909e087a2ed62237f7fe76.html">Function qristal::vqee::getEnumName</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1ab73e851b78e33f83f389b4539a7d079a.html">Function qristal::vqee::HEA_Ansatz</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1a92f11964f5042cfc4f77d35c3082793e.html">Function qristal::vqee::HEA_Ansatz</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1ab843871a089a9a2361d8e9c4d7b947cb.html">Function qristal::vqee::HEA_String</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1a3ca0638d0a6ba01ccc9c96ab653a6dfc.html">Function qristal::vqee::hydrogenChainGeometry</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1a7abc548c902c4cac1f894e173cfdac21.html">Function qristal::vqee::makeJob</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1a5e802f970d241a2341983052458b3f90.html">Function qristal::vqee::pauliStringFromGeometry</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1a8ecaa71ad6546cd528dd13934c25ca28.html">Function qristal::vqee::setAnsatz</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1a718495c669a5e18bd0ebde717eaa44ee.html">Function qristal::vqee::stringToAnsatz</a></li>
-<li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1afda1a2ea7c91aa4ebb089b82e6500d36.html">Function qristal::vqee::UCCSD_Ansatz</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1aa41e4bc1c0abb8609cf1cd7f462bccc2.html">Function qristal::vqee::stringToAnsatz</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_case__generator_8hpp_1ab19835bd104c8690ff23116e72aed461.html">Function qristal::vqee::UCCSD_Ansatz</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="#typedefs">Typedefs</a><ul>
@@ -206,7 +208,7 @@
 <ul class="treeView" id="class-treeView">
   <li>
     <ul class="collapsibleList">
-      <li>Namespace <a href="namespace_qristal.html#namespace-qristal">qristal</a><ul><li>Namespace <a href="namespace_qristal__vqee.html#namespace-qristal-vqee">qristal::vqee</a><ul><li>Struct <a href="structqristal_1_1vqee_1_1Params.html#exhale-struct-structqristal-1-1vqee-1-1Params">Params</a></li><li>Struct <a href="structqristal_1_1vqee_1_1vqe__iteration__data.html#exhale-struct-structqristal-1-1vqee-1-1vqe-iteration-data">vqe_iteration_data</a></li><li>Class <a href="classqristal_1_1vqee_1_1AdamMLP.html#exhale-class-classqristal-1-1vqee-1-1AdamMLP">AdamMLP</a></li><li>Class <a href="classqristal_1_1vqee_1_1CmaesMLP.html#exhale-class-classqristal-1-1vqee-1-1CmaesMLP">CmaesMLP</a></li><li>Class <a href="classqristal_1_1vqee_1_1LbfgsMLP.html#exhale-class-classqristal-1-1vqee-1-1LbfgsMLP">LbfgsMLP</a></li><li>Class <a href="classqristal_1_1vqee_1_1NelderMeadNLO.html#exhale-class-classqristal-1-1vqee-1-1NelderMeadNLO">NelderMeadNLO</a></li><li>Class <a href="classqristal_1_1vqee_1_1NLO.html#exhale-class-classqristal-1-1vqee-1-1NLO">NLO</a></li><li>Class <a href="classqristal_1_1vqee_1_1VQEE.html#exhale-class-classqristal-1-1vqee-1-1VQEE">VQEE</a></li><li>Class <a href="classqristal_1_1vqee_1_1VqeOpt.html#exhale-class-classqristal-1-1vqee-1-1VqeOpt">VqeOpt</a></li><li>Enum <a href="enum_case__generator_8hpp_1a78dd4cb59afb128640ea563bcf401baa.html#exhale-enum-case-generator-8hpp-1a78dd4cb59afb128640ea563bcf401baa">AnsatzID</a></li><li class="lastChild">Enum <a href="enum_case__generator_8hpp_1aa10333edc26c1e7d68bbcdfc4b90575c.html#exhale-enum-case-generator-8hpp-1aa10333edc26c1e7d68bbcdfc4b90575c">JobID</a></li></ul></li><li>Struct <a href="structqristal_1_1noise__aware__placement__config.html#exhale-struct-structqristal-1-1noise-aware-placement-config">noise_aware_placement_config</a></li><li>Struct <a href="structqristal_1_1noise__channel__components.html#exhale-struct-structqristal-1-1noise-channel-components">noise_channel_components</a></li><li>Struct <a href="structqristal_1_1NoiseProperties.html#exhale-struct-structqristal-1-1NoiseProperties">NoiseProperties</a></li><li>Struct <a href="structqristal_1_1pair__hash.html#exhale-struct-structqristal-1-1pair-hash">pair_hash</a></li><li>Struct <a href="structqristal_1_1ReadoutError.html#exhale-struct-structqristal-1-1ReadoutError">ReadoutError</a></li><li>Class <a href="classqristal_1_1CircuitBuilder.html#exhale-class-classqristal-1-1CircuitBuilder">CircuitBuilder</a></li><li>Class <a href="classqristal_1_1CirqQsim.html#exhale-class-classqristal-1-1CirqQsim">CirqQsim</a></li><li>Class <a href="classqristal_1_1CirqQsimCPU.html#exhale-class-classqristal-1-1CirqQsimCPU">CirqQsimCPU</a></li><li>Class <a href="classqristal_1_1cudaq__ir__converter.html#exhale-class-classqristal-1-1cudaq-ir-converter">cudaq_ir_converter</a></li><li>Class <a href="classqristal_1_1cudaq__sim__pool.html#exhale-class-classqristal-1-1cudaq-sim-pool">cudaq_sim_pool</a></li><li>Class <a href="classqristal_1_1EmulatorNoiseModel.html#exhale-class-classqristal-1-1EmulatorNoiseModel">EmulatorNoiseModel</a></li><li>Class <a href="classqristal_1_1MpsAccelerator.html#exhale-class-classqristal-1-1MpsAccelerator">MpsAccelerator</a></li><li>Class <a href="classqristal_1_1noise__aware__placement__pass.html#exhale-class-classqristal-1-1noise-aware-placement-pass">noise_aware_placement_pass</a></li><li>Class <a href="classqristal_1_1NoiseModel.html#exhale-class-classqristal-1-1NoiseModel">NoiseModel</a></li><li>Class <a href="classqristal_1_1optimization__pass.html#exhale-class-classqristal-1-1optimization-pass">optimization_pass</a></li><li>Template Class <a href="classqristal_1_1Pass.html#exhale-class-classqristal-1-1Pass">Pass</a></li><li>Class <a href="classqristal_1_1Profiler.html#exhale-class-classqristal-1-1Profiler">Profiler</a></li><li>Class <a href="classqristal_1_1sequence__pass.html#exhale-class-classqristal-1-1sequence-pass">sequence_pass</a></li><li>Class <a href="classqristal_1_1session.html#exhale-class-classqristal-1-1session">session</a></li><li>Class <a href="classqristal_1_1swap__placement__pass.html#exhale-class-classqristal-1-1swap-placement-pass">swap_placement_pass</a></li><li class="lastChild">Class <a href="classqristal_1_1thread__pool.html#exhale-class-classqristal-1-1thread-pool">thread_pool</a></li></ul></li><li class="lastChild">Namespace <a href="namespace_xacc.html#namespace-xacc">xacc</a><ul><li class="lastChild">Namespace <a href="namespace_xacc__quantum.html#namespace-xacc-quantum">xacc::quantum</a><ul><li>Class <a href="classxacc_1_1quantum_1_1qb__qpu.html#exhale-class-classxacc-1-1quantum-1-1qb-qpu">qb_qpu</a></li><li class="lastChild">Class <a href="classxacc_1_1quantum_1_1qb__visitor.html#exhale-class-classxacc-1-1quantum-1-1qb-visitor">qb_visitor</a></li></ul></li></ul></li>
+      <li>Namespace <a href="namespace_qristal.html#namespace-qristal">qristal</a><ul><li>Namespace <a href="namespace_qristal__vqee.html#namespace-qristal-vqee">qristal::vqee</a><ul><li>Struct <a href="structqristal_1_1vqee_1_1Params.html#exhale-struct-structqristal-1-1vqee-1-1Params">Params</a></li><li>Struct <a href="structqristal_1_1vqee_1_1vqe__iteration__data.html#exhale-struct-structqristal-1-1vqee-1-1vqe-iteration-data">vqe_iteration_data</a></li><li>Class <a href="classqristal_1_1vqee_1_1AdamMLP.html#exhale-class-classqristal-1-1vqee-1-1AdamMLP">AdamMLP</a></li><li>Class <a href="classqristal_1_1vqee_1_1CmaesMLP.html#exhale-class-classqristal-1-1vqee-1-1CmaesMLP">CmaesMLP</a></li><li>Class <a href="classqristal_1_1vqee_1_1LbfgsMLP.html#exhale-class-classqristal-1-1vqee-1-1LbfgsMLP">LbfgsMLP</a></li><li>Class <a href="classqristal_1_1vqee_1_1NelderMeadNLO.html#exhale-class-classqristal-1-1vqee-1-1NelderMeadNLO">NelderMeadNLO</a></li><li>Class <a href="classqristal_1_1vqee_1_1NLO.html#exhale-class-classqristal-1-1vqee-1-1NLO">NLO</a></li><li>Class <a href="classqristal_1_1vqee_1_1VQEE.html#exhale-class-classqristal-1-1vqee-1-1VQEE">VQEE</a></li><li>Class <a href="classqristal_1_1vqee_1_1VqeOpt.html#exhale-class-classqristal-1-1vqee-1-1VqeOpt">VqeOpt</a></li><li>Enum <a href="enum_case__generator_8hpp_1a78dd4cb59afb128640ea563bcf401baa.html#exhale-enum-case-generator-8hpp-1a78dd4cb59afb128640ea563bcf401baa">AnsatzID</a></li><li class="lastChild">Enum <a href="enum_case__generator_8hpp_1aa10333edc26c1e7d68bbcdfc4b90575c.html#exhale-enum-case-generator-8hpp-1aa10333edc26c1e7d68bbcdfc4b90575c">JobID</a></li></ul></li><li>Struct <a href="structqristal_1_1noise__aware__placement__config.html#exhale-struct-structqristal-1-1noise-aware-placement-config">noise_aware_placement_config</a></li><li>Struct <a href="structqristal_1_1noise__channel__components.html#exhale-struct-structqristal-1-1noise-channel-components">noise_channel_components</a></li><li>Struct <a href="structqristal_1_1NoiseProperties.html#exhale-struct-structqristal-1-1NoiseProperties">NoiseProperties</a></li><li>Struct <a href="structqristal_1_1pair__hash.html#exhale-struct-structqristal-1-1pair-hash">pair_hash</a></li><li>Struct <a href="structqristal_1_1ReadoutError.html#exhale-struct-structqristal-1-1ReadoutError">ReadoutError</a></li><li>Class <a href="classqristal_1_1CircuitBuilder.html#exhale-class-classqristal-1-1CircuitBuilder">CircuitBuilder</a></li><li>Class <a href="classqristal_1_1CirqQsim.html#exhale-class-classqristal-1-1CirqQsim">CirqQsim</a></li><li>Class <a href="classqristal_1_1CirqQsimCPU.html#exhale-class-classqristal-1-1CirqQsimCPU">CirqQsimCPU</a></li><li>Class <a href="classqristal_1_1cudaq__ir__converter.html#exhale-class-classqristal-1-1cudaq-ir-converter">cudaq_ir_converter</a></li><li>Class <a href="classqristal_1_1cudaq__sim__pool.html#exhale-class-classqristal-1-1cudaq-sim-pool">cudaq_sim_pool</a></li><li>Class <a href="classqristal_1_1EmulatorNoiseModel.html#exhale-class-classqristal-1-1EmulatorNoiseModel">EmulatorNoiseModel</a></li><li>Class <a href="classqristal_1_1MpsAccelerator.html#exhale-class-classqristal-1-1MpsAccelerator">MpsAccelerator</a></li><li>Class <a href="classqristal_1_1noise__aware__placement__pass.html#exhale-class-classqristal-1-1noise-aware-placement-pass">noise_aware_placement_pass</a></li><li>Class <a href="classqristal_1_1NoiseModel.html#exhale-class-classqristal-1-1NoiseModel">NoiseModel</a></li><li>Class <a href="classqristal_1_1optimization__pass.html#exhale-class-classqristal-1-1optimization-pass">optimization_pass</a></li><li>Template Class <a href="classqristal_1_1Pass.html#exhale-class-classqristal-1-1Pass">Pass</a></li><li>Class <a href="classqristal_1_1Profiler.html#exhale-class-classqristal-1-1Profiler">Profiler</a></li><li>Class <a href="classqristal_1_1sequence__pass.html#exhale-class-classqristal-1-1sequence-pass">sequence_pass</a></li><li>Class <a href="classqristal_1_1session.html#exhale-class-classqristal-1-1session">session</a></li><li>Class <a href="classqristal_1_1swap__placement__pass.html#exhale-class-classqristal-1-1swap-placement-pass">swap_placement_pass</a></li><li class="lastChild">Class <a href="classqristal_1_1thread__pool.html#exhale-class-classqristal-1-1thread-pool">thread_pool</a></li></ul></li><li class="lastChild">Namespace <a href="namespace_xacc.html#namespace-xacc">xacc</a><ul><li class="lastChild">Namespace <a href="namespace_xacc__quantum.html#namespace-xacc-quantum">xacc::quantum</a><ul><li>Class <a href="classxacc_1_1quantum_1_1qdk.html#exhale-class-classxacc-1-1quantum-1-1qdk">qdk</a></li><li>Class <a href="classxacc_1_1quantum_1_1visitor.html#exhale-class-classxacc-1-1quantum-1-1visitor">visitor</a></li><li>Class <a href="classxacc_1_1quantum_1_1visitor__ACZ.html#exhale-class-classxacc-1-1quantum-1-1visitor-ACZ">visitor_ACZ</a></li><li class="lastChild">Class <a href="classxacc_1_1quantum_1_1visitor__CZ.html#exhale-class-classxacc-1-1quantum-1-1visitor-CZ">visitor_CZ</a></li></ul></li></ul></li>
     </ul>
   </li><!-- only tree view element -->
 </ul><!-- /treeView class-treeView --></section>
@@ -215,7 +217,7 @@
 <ul class="treeView" id="file-treeView">
   <li>
     <ul class="collapsibleList">
-      <li>Directory <a href="dir_core.html#dir-core">core</a><ul><li class="lastChild">Directory <a href="dir_core_include.html#dir-core-include">include</a><ul><li class="lastChild">Directory <a href="dir_core_include_qristal.html#dir-core-include-qristal">qristal</a><ul><li class="lastChild">Directory <a href="dir_core_include_qristal_core.html#dir-core-include-qristal-core">core</a><ul><li>Directory <a href="dir_core_include_qristal_core_backends.html#dir-core-include-qristal-core-backends">backends</a><ul><li class="lastChild">Directory <a href="dir_core_include_qristal_core_backends_qb_hardware.html#dir-core-include-qristal-core-backends-qb-hardware">qb_hardware</a><ul><li>File <a href="file_core_include_qristal_core_backends_qb_hardware_qb_qpu.hpp.html#file-core-include-qristal-core-backends-qb-hardware-qb-qpu.hpp">qb_qpu.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_backends_qb_hardware_qb_visitor.hpp.html#file-core-include-qristal-core-backends-qb-hardware-qb-visitor.hpp">qb_visitor.hpp</a></li></ul></li></ul></li><li>Directory <a href="dir_core_include_qristal_core_cudaq.html#dir-core-include-qristal-core-cudaq">cudaq</a><ul><li>File <a href="file_core_include_qristal_core_cudaq_ir_converter.hpp.html#file-core-include-qristal-core-cudaq-ir-converter.hpp">ir_converter.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_cudaq_sim_pool.hpp.html#file-core-include-qristal-core-cudaq-sim-pool.hpp">sim_pool.hpp</a></li></ul></li><li>Directory <a href="dir_core_include_qristal_core_noise_model.html#dir-core-include-qristal-core-noise-model">noise_model</a><ul><li>File <a href="file_core_include_qristal_core_noise_model_noise_model.hpp.html#file-core-include-qristal-core-noise-model-noise-model.hpp">noise_model.hpp</a></li><li>File <a href="file_core_include_qristal_core_noise_model_noise_properties.hpp.html#file-core-include-qristal-core-noise-model-noise-properties.hpp">noise_properties.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_noise_model_readout_error.hpp.html#file-core-include-qristal-core-noise-model-readout-error.hpp">readout_error.hpp</a></li></ul></li><li>Directory <a href="dir_core_include_qristal_core_optimization.html#dir-core-include-qristal-core-optimization">optimization</a><ul><li class="lastChild">Directory <a href="dir_core_include_qristal_core_optimization_vqee.html#dir-core-include-qristal-core-optimization-vqee">vqee</a><ul><li>File <a href="file_core_include_qristal_core_optimization_vqee_case_generator.hpp.html#file-core-include-qristal-core-optimization-vqee-case-generator.hpp">case_generator.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_optimization_vqee_vqee.hpp.html#file-core-include-qristal-core-optimization-vqee-vqee.hpp">vqee.hpp</a></li></ul></li></ul></li><li>Directory <a href="dir_core_include_qristal_core_passes.html#dir-core-include-qristal-core-passes">passes</a><ul><li>File <a href="file_core_include_qristal_core_passes_base_pass.hpp.html#file-core-include-qristal-core-passes-base-pass.hpp">base_pass.hpp</a></li><li>File <a href="file_core_include_qristal_core_passes_circuit_opt_passes.hpp.html#file-core-include-qristal-core-passes-circuit-opt-passes.hpp">circuit_opt_passes.hpp</a></li><li>File <a href="file_core_include_qristal_core_passes_noise_aware_placement_config.hpp.html#file-core-include-qristal-core-passes-noise-aware-placement-config.hpp">noise_aware_placement_config.hpp</a></li><li>File <a href="file_core_include_qristal_core_passes_noise_aware_placement_pass.hpp.html#file-core-include-qristal-core-passes-noise-aware-placement-pass.hpp">noise_aware_placement_pass.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_passes_swap_placement_pass.hpp.html#file-core-include-qristal-core-passes-swap-placement-pass.hpp">swap_placement_pass.hpp</a></li></ul></li><li>File <a href="file_core_include_qristal_core_circuit_builder.hpp.html#file-core-include-qristal-core-circuit-builder.hpp">circuit_builder.hpp</a></li><li>File <a href="file_core_include_qristal_core_profiler.hpp.html#file-core-include-qristal-core-profiler.hpp">profiler.hpp</a></li><li>File <a href="file_core_include_qristal_core_session.hpp.html#file-core-include-qristal-core-session.hpp">session.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_thread_pool.hpp.html#file-core-include-qristal-core-thread-pool.hpp">thread_pool.hpp</a></li></ul></li></ul></li></ul></li></ul></li><li class="lastChild">Directory <a href="dir_emulator.html#dir-emulator">emulator</a><ul><li class="lastChild">Directory <a href="dir_emulator_include.html#dir-emulator-include">include</a><ul><li class="lastChild">Directory <a href="dir_emulator_include_qristal.html#dir-emulator-include-qristal">qristal</a><ul><li class="lastChild">Directory <a href="dir_emulator_include_qristal_emulator.html#dir-emulator-include-qristal-emulator">emulator</a><ul><li>Directory <a href="dir_emulator_include_qristal_emulator_noise_model.html#dir-emulator-include-qristal-emulator-noise-model">noise_model</a><ul><li class="lastChild">File <a href="file_emulator_include_qristal_emulator_noise_model_EmulatorNoiseModel.hpp.html#file-emulator-include-qristal-emulator-noise-model-EmulatorNoiseModel.hpp">EmulatorNoiseModel.hpp</a></li></ul></li><li>Directory <a href="dir_emulator_include_qristal_emulator_nv_sim.html#dir-emulator-include-qristal-emulator-nv-sim">nv_sim</a><ul><li class="lastChild">File <a href="file_emulator_include_qristal_emulator_nv_sim_mps_accelerator.hpp.html#file-emulator-include-qristal-emulator-nv-sim-mps-accelerator.hpp">mps_accelerator.hpp</a></li></ul></li><li>Directory <a href="dir_emulator_include_qristal_emulator_qsim.html#dir-emulator-include-qristal-emulator-qsim">qsim</a><ul><li class="lastChild">File <a href="file_emulator_include_qristal_emulator_qsim_qsim_emulator.hpp.html#file-emulator-include-qristal-emulator-qsim-qsim-emulator.hpp">qsim_emulator.hpp</a></li></ul></li><li class="lastChild">File <a href="file_emulator_include_qristal_emulator_emulator.hpp.html#file-emulator-include-qristal-emulator-emulator.hpp">emulator.hpp</a></li></ul></li></ul></li></ul></li></ul></li>
+      <li>Directory <a href="dir_core.html#dir-core">core</a><ul><li class="lastChild">Directory <a href="dir_core_include.html#dir-core-include">include</a><ul><li class="lastChild">Directory <a href="dir_core_include_qristal.html#dir-core-include-qristal">qristal</a><ul><li class="lastChild">Directory <a href="dir_core_include_qristal_core.html#dir-core-include-qristal-core">core</a><ul><li>Directory <a href="dir_core_include_qristal_core_backends.html#dir-core-include-qristal-core-backends">backends</a><ul><li class="lastChild">Directory <a href="dir_core_include_qristal_core_backends_hardware.html#dir-core-include-qristal-core-backends-hardware">hardware</a><ul><li class="lastChild">Directory <a href="dir_core_include_qristal_core_backends_hardware_qb.html#dir-core-include-qristal-core-backends-hardware-qb">qb</a><ul><li>File <a href="file_core_include_qristal_core_backends_hardware_qb_qdk.hpp.html#file-core-include-qristal-core-backends-hardware-qb-qdk.hpp">qdk.hpp</a></li><li>File <a href="file_core_include_qristal_core_backends_hardware_qb_visitor.hpp.html#file-core-include-qristal-core-backends-hardware-qb-visitor.hpp">visitor.hpp</a></li><li>File <a href="file_core_include_qristal_core_backends_hardware_qb_visitor_ACZ.hpp.html#file-core-include-qristal-core-backends-hardware-qb-visitor-ACZ.hpp">visitor_ACZ.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_backends_hardware_qb_visitor_CZ.hpp.html#file-core-include-qristal-core-backends-hardware-qb-visitor-CZ.hpp">visitor_CZ.hpp</a></li></ul></li></ul></li></ul></li><li>Directory <a href="dir_core_include_qristal_core_cudaq.html#dir-core-include-qristal-core-cudaq">cudaq</a><ul><li>File <a href="file_core_include_qristal_core_cudaq_ir_converter.hpp.html#file-core-include-qristal-core-cudaq-ir-converter.hpp">ir_converter.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_cudaq_sim_pool.hpp.html#file-core-include-qristal-core-cudaq-sim-pool.hpp">sim_pool.hpp</a></li></ul></li><li>Directory <a href="dir_core_include_qristal_core_noise_model.html#dir-core-include-qristal-core-noise-model">noise_model</a><ul><li>File <a href="file_core_include_qristal_core_noise_model_noise_model.hpp.html#file-core-include-qristal-core-noise-model-noise-model.hpp">noise_model.hpp</a></li><li>File <a href="file_core_include_qristal_core_noise_model_noise_properties.hpp.html#file-core-include-qristal-core-noise-model-noise-properties.hpp">noise_properties.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_noise_model_readout_error.hpp.html#file-core-include-qristal-core-noise-model-readout-error.hpp">readout_error.hpp</a></li></ul></li><li>Directory <a href="dir_core_include_qristal_core_optimization.html#dir-core-include-qristal-core-optimization">optimization</a><ul><li class="lastChild">Directory <a href="dir_core_include_qristal_core_optimization_vqee.html#dir-core-include-qristal-core-optimization-vqee">vqee</a><ul><li>File <a href="file_core_include_qristal_core_optimization_vqee_case_generator.hpp.html#file-core-include-qristal-core-optimization-vqee-case-generator.hpp">case_generator.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_optimization_vqee_vqee.hpp.html#file-core-include-qristal-core-optimization-vqee-vqee.hpp">vqee.hpp</a></li></ul></li></ul></li><li>Directory <a href="dir_core_include_qristal_core_passes.html#dir-core-include-qristal-core-passes">passes</a><ul><li>File <a href="file_core_include_qristal_core_passes_base_pass.hpp.html#file-core-include-qristal-core-passes-base-pass.hpp">base_pass.hpp</a></li><li>File <a href="file_core_include_qristal_core_passes_circuit_opt_passes.hpp.html#file-core-include-qristal-core-passes-circuit-opt-passes.hpp">circuit_opt_passes.hpp</a></li><li>File <a href="file_core_include_qristal_core_passes_noise_aware_placement_config.hpp.html#file-core-include-qristal-core-passes-noise-aware-placement-config.hpp">noise_aware_placement_config.hpp</a></li><li>File <a href="file_core_include_qristal_core_passes_noise_aware_placement_pass.hpp.html#file-core-include-qristal-core-passes-noise-aware-placement-pass.hpp">noise_aware_placement_pass.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_passes_swap_placement_pass.hpp.html#file-core-include-qristal-core-passes-swap-placement-pass.hpp">swap_placement_pass.hpp</a></li></ul></li><li>File <a href="file_core_include_qristal_core_circuit_builder.hpp.html#file-core-include-qristal-core-circuit-builder.hpp">circuit_builder.hpp</a></li><li>File <a href="file_core_include_qristal_core_profiler.hpp.html#file-core-include-qristal-core-profiler.hpp">profiler.hpp</a></li><li>File <a href="file_core_include_qristal_core_session.hpp.html#file-core-include-qristal-core-session.hpp">session.hpp</a></li><li class="lastChild">File <a href="file_core_include_qristal_core_thread_pool.hpp.html#file-core-include-qristal-core-thread-pool.hpp">thread_pool.hpp</a></li></ul></li></ul></li></ul></li></ul></li><li class="lastChild">Directory <a href="dir_emulator.html#dir-emulator">emulator</a><ul><li class="lastChild">Directory <a href="dir_emulator_include.html#dir-emulator-include">include</a><ul><li class="lastChild">Directory <a href="dir_emulator_include_qristal.html#dir-emulator-include-qristal">qristal</a><ul><li class="lastChild">Directory <a href="dir_emulator_include_qristal_emulator.html#dir-emulator-include-qristal-emulator">emulator</a><ul><li>Directory <a href="dir_emulator_include_qristal_emulator_noise_model.html#dir-emulator-include-qristal-emulator-noise-model">noise_model</a><ul><li class="lastChild">File <a href="file_emulator_include_qristal_emulator_noise_model_EmulatorNoiseModel.hpp.html#file-emulator-include-qristal-emulator-noise-model-EmulatorNoiseModel.hpp">EmulatorNoiseModel.hpp</a></li></ul></li><li>Directory <a href="dir_emulator_include_qristal_emulator_nv_sim.html#dir-emulator-include-qristal-emulator-nv-sim">nv_sim</a><ul><li class="lastChild">File <a href="file_emulator_include_qristal_emulator_nv_sim_mps_accelerator.hpp.html#file-emulator-include-qristal-emulator-nv-sim-mps-accelerator.hpp">mps_accelerator.hpp</a></li></ul></li><li>Directory <a href="dir_emulator_include_qristal_emulator_qsim.html#dir-emulator-include-qristal-emulator-qsim">qsim</a><ul><li class="lastChild">File <a href="file_emulator_include_qristal_emulator_qsim_qsim_emulator.hpp.html#file-emulator-include-qristal-emulator-qsim-qsim-emulator.hpp">qsim_emulator.hpp</a></li></ul></li><li class="lastChild">File <a href="file_emulator_include_qristal_emulator_emulator.hpp.html#file-emulator-include-qristal-emulator-emulator.hpp">emulator.hpp</a></li></ul></li></ul></li></ul></li></ul></li>
     </ul>
   </li><!-- only tree view element -->
 </ul><!-- /treeView file-treeView --></section>
@@ -581,24 +583,49 @@
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__qpu.html">Class qb_qpu</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__qpu.html#inheritance-relationships">Inheritance Relationships</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__qpu.html#base-type">Base Type</a></li>
+<li class="toctree-l1"><a class="reference internal" href="classxacc_1_1quantum_1_1qdk.html">Class qdk</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1qdk.html#inheritance-relationships">Inheritance Relationships</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="classxacc_1_1quantum_1_1qdk.html#base-type">Base Type</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__qpu.html#class-documentation">Class Documentation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1qdk.html#class-documentation">Class Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__visitor.html">Class qb_visitor</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__visitor.html#inheritance-relationships">Inheritance Relationships</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__visitor.html#base-type">Base Type</a></li>
+<li class="toctree-l1"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor.html">Class visitor</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor.html#inheritance-relationships">Inheritance Relationships</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor.html#base-type">Base Type</a></li>
+<li class="toctree-l3"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor.html#derived-types">Derived Types</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1qb__visitor.html#class-documentation">Class Documentation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor.html#class-documentation">Class Documentation</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__ACZ.html">Class visitor_ACZ</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__ACZ.html#inheritance-relationships">Inheritance Relationships</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__ACZ.html#base-type">Base Type</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__ACZ.html#class-documentation">Class Documentation</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__CZ.html">Class visitor_CZ</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__CZ.html#inheritance-relationships">Inheritance Relationships</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__CZ.html#base-type">Base Type</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__CZ.html#class-documentation">Class Documentation</a></li>
 </ul>
 </li>
 </ul>
@@ -643,136 +670,136 @@
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_emulator_8hpp_1af683f73f51f7fad07c44b5583d2060b7.html">Function get_emulator_noise_model</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_emulator_8hpp_1af683f73f51f7fad07c44b5583d2060b7.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_emulator_8hpp_1adfaff34883361f2dd62b27550bac36fe.html">Function get_emulator_noise_model</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_emulator_8hpp_1adfaff34883361f2dd62b27550bac36fe.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a487d72f94356a43f8efee9c2b34943d8.html">Function qristal::create_circuit_optimizer_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a487d72f94356a43f8efee9c2b34943d8.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a25c8bec252abb54a785117a93efcc789.html">Function qristal::create_circuit_optimizer_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a25c8bec252abb54a785117a93efcc789.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1abbbd7e3f01265e0e33a2801252dc0a53.html">Function qristal::create_commute_through_multis_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1abbbd7e3f01265e0e33a2801252dc0a53.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a5ec100f2b4fe812def85438236872f02.html">Function qristal::create_commute_through_multis_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a5ec100f2b4fe812def85438236872f02.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a02c16ea9f8d031bd5bbf5c1d3c1970dc.html">Function qristal::create_decompose_swap_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a02c16ea9f8d031bd5bbf5c1d3c1970dc.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1aead9720b2d95a57b2dc39424ddc9c64d.html">Function qristal::create_decompose_swap_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1aead9720b2d95a57b2dc39424ddc9c64d.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a2d2285d01e059fcd4a8c90d67b106743.html">Function qristal::create_decompose_ZX_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a2d2285d01e059fcd4a8c90d67b106743.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1afbe251bff9868ec73b65b5c9624c7f48.html">Function qristal::create_decompose_ZX_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1afbe251bff9868ec73b65b5c9624c7f48.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a7558c8a4b20f4998486bf1d809094875.html">Function qristal::create_initial_state_simplify_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a7558c8a4b20f4998486bf1d809094875.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a90f03c5a631a262eed975e2e4acf90dd.html">Function qristal::create_initial_state_simplify_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a90f03c5a631a262eed975e2e4acf90dd.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1ab84e7009dac394c6989cb9f130e42b08.html">Function qristal::create_noise_aware_placement_pass(const noise_aware_placement_config&amp;)</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1ab84e7009dac394c6989cb9f130e42b08.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a717e4729da81e7d44b1180889a7c3fac.html">Function qristal::create_noise_aware_placement_pass(const noise_aware_placement_config&amp;)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a717e4729da81e7d44b1180889a7c3fac.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1aacdb0d9acd9238a42d95dc7007316c40.html">Function qristal::create_noise_aware_placement_pass(std::shared_ptr&lt;xacc::Accelerator&gt;)</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1aacdb0d9acd9238a42d95dc7007316c40.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1aa13e379a0c2cb8df6223c9a145b37c59.html">Function qristal::create_noise_aware_placement_pass(std::shared_ptr&lt;xacc::Accelerator&gt;)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1aa13e379a0c2cb8df6223c9a145b37c59.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1ac864c8d9dcb9a05b398212c020d7d478.html">Function qristal::create_optimise_cliffords_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1ac864c8d9dcb9a05b398212c020d7d478.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a2ae73c58378780bd78e317bab3c07a32.html">Function qristal::create_optimise_cliffords_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a2ae73c58378780bd78e317bab3c07a32.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1ad08a9faa73b37279f1ead13be8093bab.html">Function qristal::create_optimise_post_routing_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1ad08a9faa73b37279f1ead13be8093bab.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a35775679e393575b18d35db8cc9582a5.html">Function qristal::create_optimise_post_routing_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a35775679e393575b18d35db8cc9582a5.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a81c3d19fd2682239bbd9249c69ec6dc0.html">Function qristal::create_peephole_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a81c3d19fd2682239bbd9249c69ec6dc0.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a69841193d5b7e6bd134ff73fd9ae0b6d.html">Function qristal::create_peephole_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a69841193d5b7e6bd134ff73fd9ae0b6d.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1ad1a81d44b9dc71792af64f54992bbdd0.html">Function qristal::create_rebase_to_clifford_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1ad1a81d44b9dc71792af64f54992bbdd0.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a33219fda6da905d8cbf8106ae42d0c1a.html">Function qristal::create_rebase_to_clifford_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a33219fda6da905d8cbf8106ae42d0c1a.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a2a6ed3a4cfa3d0d8ec4b7f69367450c6.html">Function qristal::create_remove_redundancies_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a2a6ed3a4cfa3d0d8ec4b7f69367450c6.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a933afc036cea2f09756ee761909d7624.html">Function qristal::create_remove_redundancies_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a933afc036cea2f09756ee761909d7624.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a0baf91cdb7c9f783fd63527beff58027.html">Function qristal::create_swap_placement_pass(const std::vector&lt;std::pair&lt;int, int&gt;&gt;&amp;)</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a0baf91cdb7c9f783fd63527beff58027.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a2d39d534b08204042c939ff913e8922c.html">Function qristal::create_swap_placement_pass(const std::vector&lt;std::pair&lt;int, int&gt;&gt;&amp;)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a2d39d534b08204042c939ff913e8922c.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a31fc03cfe90a3f44fcc5605b219258f9.html">Function qristal::create_swap_placement_pass(std::shared_ptr&lt;xacc::Accelerator&gt;)</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a31fc03cfe90a3f44fcc5605b219258f9.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a0c7414393b53cd595f315c59da514626.html">Function qristal::create_swap_placement_pass(std::shared_ptr&lt;xacc::Accelerator&gt;)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a0c7414393b53cd595f315c59da514626.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a6b0c9fffff783343143a33f0214f08d2.html">Function qristal::create_two_qubit_squash_pass</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a6b0c9fffff783343143a33f0214f08d2.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a3cf3918fcbcb2c559fb2c5336f6b637e.html">Function qristal::create_two_qubit_squash_pass</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a3cf3918fcbcb2c559fb2c5336f6b637e.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a9a73e5108b4c5918f2b1c0f22be34d08.html">Function qristal::execute_on_qb_hardware</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a9a73e5108b4c5918f2b1c0f22be34d08.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1af433874b21f6e3bb6f9aac4e6b983861.html">Function qristal::execute_on_qb_hardware</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1af433874b21f6e3bb6f9aac4e6b983861.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
@@ -787,8 +814,8 @@
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1accdcb2d78f78b9b243e35aee35dd35da.html">Function qristal::uniqueBitsQD</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1accdcb2d78f78b9b243e35aee35dd35da.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_namespaceqristal_1a4b5d78bb0bdf8b9a6181a926070e2af6.html">Function qristal::uniqueBitsQD</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_namespaceqristal_1a4b5d78bb0bdf8b9a6181a926070e2af6.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
@@ -803,8 +830,8 @@
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_case__generator_8hpp_1ad57e6a55d85f5b8a454fdeb8c00f4cd8.html">Function qristal::vqee::ASWAP_Ansatz</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_case__generator_8hpp_1ad57e6a55d85f5b8a454fdeb8c00f4cd8.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_case__generator_8hpp_1a00e9c2eba208fcb4fd182ccf7559589b.html">Function qristal::vqee::ASWAP_Ansatz</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_case__generator_8hpp_1a00e9c2eba208fcb4fd182ccf7559589b.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
@@ -827,8 +854,8 @@
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_case__generator_8hpp_1ab73e851b78e33f83f389b4539a7d079a.html">Function qristal::vqee::HEA_Ansatz</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_case__generator_8hpp_1ab73e851b78e33f83f389b4539a7d079a.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_case__generator_8hpp_1a92f11964f5042cfc4f77d35c3082793e.html">Function qristal::vqee::HEA_Ansatz</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_case__generator_8hpp_1a92f11964f5042cfc4f77d35c3082793e.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
@@ -875,16 +902,16 @@
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_case__generator_8hpp_1a718495c669a5e18bd0ebde717eaa44ee.html">Function qristal::vqee::stringToAnsatz</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_case__generator_8hpp_1a718495c669a5e18bd0ebde717eaa44ee.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_case__generator_8hpp_1aa41e4bc1c0abb8609cf1cd7f462bccc2.html">Function qristal::vqee::stringToAnsatz</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_case__generator_8hpp_1aa41e4bc1c0abb8609cf1cd7f462bccc2.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="function_case__generator_8hpp_1afda1a2ea7c91aa4ebb089b82e6500d36.html">Function qristal::vqee::UCCSD_Ansatz</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="function_case__generator_8hpp_1afda1a2ea7c91aa4ebb089b82e6500d36.html#function-documentation">Function Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="function_case__generator_8hpp_1ab19835bd104c8690ff23116e72aed461.html">Function qristal::vqee::UCCSD_Ansatz</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="function_case__generator_8hpp_1ab19835bd104c8690ff23116e72aed461.html#function-documentation">Function Documentation</a></li>
 </ul>
 </li>
 </ul>

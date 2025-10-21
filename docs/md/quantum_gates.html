@@ -258,6 +258,25 @@
 </li>
 </ul>
 </li>
+<li><p>ACZ - anti-controlled-Z</p>
+<ul>
+<li><p>Unitary Description and Decomposition Rules</p>
+<p>As per CZ, but acting on the opposite control state, i.e. applies a Z operation to the target qubit if the control qubit is zero.</p>
+</li>
+<li><p>OpenQASM</p>
+<p>Not supported.</p>
+</li>
+<li><p>QB-extended XASM</p>
+<p>Gate format: <code class="docutils literal notranslate"><span class="pre">CZ(&lt;control_qubit&gt;,&lt;target_qubit&gt;,c[01]));</span></code></p>
+</li>
+<li><p>QB Native Transpilation</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">acz</span><span class="p">(</span><span class="n">q0</span><span class="p">,</span> <span class="n">q1</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>where q0 is the control qubit and q1 is the target qubit.</p>
+</li>
+</ul>
+</li>
 <li><p><span class="math notranslate nohighlight">\(R_x(\theta)\)</span> - Pauli rotation on <em>X</em>-axis by <span class="math notranslate nohighlight">\(\theta\)</span></p>
 <ul>
 <li><p>Unitary Description and Decomposition Rules</p>

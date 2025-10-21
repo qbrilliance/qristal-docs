@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class qdk &mdash; Qristal  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css" />
+      <link rel="stylesheet" type="text/css" href="../_static/styles/custom.css" />
+
+  
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-EML76VL6ZZ"></script>
+        <script src="../_static/js/qb_ga.js"></script>
+        <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js"></script>
+        <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Class visitor" href="classxacc_1_1quantum_1_1visitor.html" />
+    <link rel="prev" title="Class VqeOpt" href="classqristal_1_1vqee_1_1VqeOpt.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Qristal
+              <img src="../_static/qb_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Basic Usage</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../rst/getting_started.html">Getting started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../rst/examples.html">Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../rst/backends.html">Backends</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../rst/emulator.html">Qristal Emulator Getting Started Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../rst/vqpu.html">Qristal Virtual QPU</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Advanced Topics</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../rst/noise_models.html">Noise models</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../rst/noise_models.html#user-defined-noise-models">User defined noise models</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../rst/parametrization.html">Parametrized Quantum Circuits</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../rst/vqe.html">Variational Quantum Eigensolver (VQE)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../rst/nextflow.html">Nextflow</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../rst/quantum_gates.html">Quantum Gates</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Source Code Documentation</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="library_root.html">C++ API</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="library_root.html#class-hierarchy">Class Hierarchy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="library_root.html#file-hierarchy">File Hierarchy</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="library_root.html#full-api">Full API</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#namespaces">Namespaces</a></li>
+<li class="toctree-l3 current"><a class="reference internal" href="library_root.html#classes-and-structs">Classes and Structs</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="structqristal_1_1noise__aware__placement__config.html">Struct noise_aware_placement_config</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structqristal_1_1noise__channel__components.html">Struct noise_channel_components</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structqristal_1_1NoiseProperties.html">Struct NoiseProperties</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structqristal_1_1pair__hash.html">Struct pair_hash</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structqristal_1_1ReadoutError.html">Struct ReadoutError</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structqristal_1_1vqee_1_1Params.html">Struct Params</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structqristal_1_1vqee_1_1vqe__iteration__data.html">Struct vqe_iteration_data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1CircuitBuilder.html">Class CircuitBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1CirqQsim.html">Class CirqQsim</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1CirqQsimCPU.html">Class CirqQsimCPU</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1cudaq__ir__converter.html">Class cudaq_ir_converter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1cudaq__sim__pool.html">Class cudaq_sim_pool</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1EmulatorNoiseModel.html">Class EmulatorNoiseModel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1MpsAccelerator.html">Class MpsAccelerator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1noise__aware__placement__pass.html">Class noise_aware_placement_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1NoiseModel.html">Class NoiseModel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1optimization__pass.html">Class optimization_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1Pass.html">Template Class Pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1Profiler.html">Class Profiler</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1sequence__pass.html">Class sequence_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1session.html">Class session</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1swap__placement__pass.html">Class swap_placement_pass</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1thread__pool.html">Class thread_pool</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1AdamMLP.html">Class AdamMLP</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1CmaesMLP.html">Class CmaesMLP</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1LbfgsMLP.html">Class LbfgsMLP</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1NelderMeadNLO.html">Class NelderMeadNLO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1NLO.html">Class NLO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1VQEE.html">Class VQEE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classqristal_1_1vqee_1_1VqeOpt.html">Class VqeOpt</a></li>
+<li class="toctree-l4 current"><a class="current reference internal" href="#">Class qdk</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor.html">Class visitor</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__ACZ.html">Class visitor_ACZ</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classxacc_1_1quantum_1_1visitor__CZ.html">Class visitor_CZ</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#enums">Enums</a></li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#functions">Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="library_root.html#typedefs">Typedefs</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../rst/python_autodoc.html">Python API</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Qristal</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="library_root.html">C++ API</a></li>
+      <li class="breadcrumb-item active">Class qdk</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/_cpp_api/classxacc_1_1quantum_1_1qdk.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="class-qdk">
+<span id="exhale-class-classxacc-1-1quantum-1-1qdk"></span><h1>Class qdk<a class="headerlink" href="#class-qdk" title="Permalink to this heading"></a></h1>
+<ul class="simple">
+<li><p>Defined in <a class="reference internal" href="file_core_include_qristal_core_backends_hardware_qb_qdk.hpp.html#file-core-include-qristal-core-backends-hardware-qb-qdk-hpp"><span class="std std-ref">File qdk.hpp</span></a></p></li>
+</ul>
+<section id="inheritance-relationships">
+<h2>Inheritance Relationships<a class="headerlink" href="#inheritance-relationships" title="Permalink to this heading"></a></h2>
+<section id="base-type">
+<h3>Base Type<a class="headerlink" href="#base-type" title="Permalink to this heading"></a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">RemoteAccelerator</span></code></p></li>
+</ul>
+</section>
+</section>
+<section id="class-documentation">
+<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Permalink to this heading"></a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdkE">
+<span id="_CPPv3N4xacc7quantum3qdkE"></span><span id="_CPPv2N4xacc7quantum3qdkE"></span><span id="xacc::quantum::qdk"></span><span class="target" id="classxacc_1_1quantum_1_1qdk"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">qdk</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="n"><span class="pre">RemoteAccelerator</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdkE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Provides an <code class="docutils literal notranslate"><span class="pre">execute</span></code> implementation that maps XACC IR to a suitable JSON message for execution on QB hardware. </p>
+<p>Execution is in two phases:<ol class="loweralpha simple">
+<li><p>Circuit submission via HTTP POST to QB hardware device</p></li>
+<li><p>Using the returned ID, form a HTTP GET request and poll repeatedly until results are returned </p></li>
+</ol>
+</p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-unnamed-group">Unnamed Group</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk12getSignatureEv">
+<span id="_CPPv3N4xacc7quantum3qdk12getSignatureEv"></span><span id="_CPPv2N4xacc7quantum3qdk12getSignatureEv"></span><span id="xacc::quantum::qdk::getSignature"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1adf4fd1cd124e48ccb0a67cb27ef126ce"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">getSignature</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk12getSignatureEv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Getters. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK4xacc7quantum3qdk4nameEv">
+<span id="_CPPv3NK4xacc7quantum3qdk4nameEv"></span><span id="_CPPv2NK4xacc7quantum3qdk4nameEv"></span><span id="xacc::quantum::qdk::nameC"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a80de5151cc71c2e35bbca4885f9509dd"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">name</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4NK4xacc7quantum3qdk4nameEv" title="Permalink to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK4xacc7quantum3qdk11descriptionEv">
+<span id="_CPPv3NK4xacc7quantum3qdk11descriptionEv"></span><span id="_CPPv2NK4xacc7quantum3qdk11descriptionEv"></span><span id="xacc::quantum::qdk::descriptionC"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1ab4f69b15b35feaee21433b0de10d3cb5"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">description</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4NK4xacc7quantum3qdk11descriptionEv" title="Permalink to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK4xacc7quantum3qdk10get_qbjsonEv">
+<span id="_CPPv3NK4xacc7quantum3qdk10get_qbjsonEv"></span><span id="_CPPv2NK4xacc7quantum3qdk10get_qbjsonEv"></span><span id="xacc::quantum::qdk::get_qbjsonC"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a2b83597ed176ef7667f2e86da8feb3b9"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get_qbjson</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK4xacc7quantum3qdk10get_qbjsonEv" title="Permalink to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk3qdkEKNSt6stringEKb">
+<span id="_CPPv3N4xacc7quantum3qdk3qdkEKNSt6stringEKb"></span><span id="_CPPv2N4xacc7quantum3qdk3qdkEKNSt6stringEKb"></span><span id="xacc::quantum::qdk::qdk__ssC.bC"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1ae3df966a122dc027af31494497b08a74"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">qdk</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">name</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">debug_flag</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk3qdkEKNSt6stringEKb" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Default constructor that just inits the parent class. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdkD0Ev">
+<span id="_CPPv3N4xacc7quantum3qdkD0Ev"></span><span id="_CPPv2N4xacc7quantum3qdkD0Ev"></span><span id="xacc::quantum::qdk::~qdk"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a93b0136296f7a57da66821881e5bae5f"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">~qdk</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdkD0Ev" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Destructor. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk8isRemoteEv">
+<span id="_CPPv3N4xacc7quantum3qdk8isRemoteEv"></span><span id="_CPPv2N4xacc7quantum3qdk8isRemoteEv"></span><span id="xacc::quantum::qdk::isRemote"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a2e1f9601cd0349e661ec6196a62acad3"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">isRemote</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk8isRemoteEv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Indicate that this is indeed a remote XACC accelerator. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk13getPropertiesEv">
+<span id="_CPPv3N4xacc7quantum3qdk13getPropertiesEv"></span><span id="_CPPv2N4xacc7quantum3qdk13getPropertiesEv"></span><span id="xacc::quantum::qdk::getProperties"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1aae4c690f19ae2b63398d26fac97e87b9"></span><span class="n"><span class="pre">HeterogeneousMap</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">getProperties</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk13getPropertiesEv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Retrieve the properties of the backend. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk17configurationKeysEv">
+<span id="_CPPv3N4xacc7quantum3qdk17configurationKeysEv"></span><span id="_CPPv2N4xacc7quantum3qdk17configurationKeysEv"></span><span id="xacc::quantum::qdk::configurationKeys"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a5a6319c48c7df5f368475867399dec5a"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">configurationKeys</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk17configurationKeysEv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Get the available configuration settings. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk19updateConfigurationERK16HeterogeneousMap">
+<span id="_CPPv3N4xacc7quantum3qdk19updateConfigurationERK16HeterogeneousMap"></span><span id="_CPPv2N4xacc7quantum3qdk19updateConfigurationERK16HeterogeneousMap"></span><span id="xacc::quantum::qdk::updateConfiguration__HeterogeneousMapCR"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1ab93dec956eb2ee0145a786a2384f4cab"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">updateConfiguration</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">HeterogeneousMap</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">config</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk19updateConfigurationERK16HeterogeneousMap" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Change the configuration of QB hardware. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>config</strong> – Input the new configuration settings to be applied </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk10initializeERK16HeterogeneousMap">
+<span id="_CPPv3N4xacc7quantum3qdk10initializeERK16HeterogeneousMap"></span><span id="_CPPv2N4xacc7quantum3qdk10initializeERK16HeterogeneousMap"></span><span id="xacc::quantum::qdk::initialize__HeterogeneousMapCR"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a7c29accaed7cda03f6918e1fde77aac8"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">initialize</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">HeterogeneousMap</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">params</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">}</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk10initializeERK16HeterogeneousMap" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Initialize the configuration of QB hardware. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>params</strong> – Input the new configuration settings to be applied </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk14setup_hardwareEb">
+<span id="_CPPv3N4xacc7quantum3qdk14setup_hardwareEb"></span><span id="_CPPv2N4xacc7quantum3qdk14setup_hardwareEb"></span><span id="xacc::quantum::qdk::setup_hardware__b"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a1d5647400bf52aa5af5d7d4ca4c173a9"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setup_hardware</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">check_hardware_lifesigns</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk14setup_hardwareEb" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Initialise the QB hardware (reserve, get native gateset, etc.) </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>check_hardware_lifesigns</strong> – Check for a response from the hardware </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk7executeENSt10shared_ptrI17AcceleratorBufferEEKNSt10shared_ptrI20CompositeInstructionEEb">
+<span id="_CPPv3N4xacc7quantum3qdk7executeENSt10shared_ptrI17AcceleratorBufferEEKNSt10shared_ptrI20CompositeInstructionEEb"></span><span id="_CPPv2N4xacc7quantum3qdk7executeENSt10shared_ptrI17AcceleratorBufferEEKNSt10shared_ptrI20CompositeInstructionEEb"></span><span id="xacc::quantum::qdk::execute__std::shared_ptr:AcceleratorBuffer:.std::shared_ptr:CompositeInstruction:C.b"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1ac9c30e64984232b568421a21f7a2804c"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">execute</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">shared_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">AcceleratorBuffer</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">buffer</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">shared_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">CompositeInstruction</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">function</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">execute_circuit</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk7executeENSt10shared_ptrI17AcceleratorBufferEEKNSt10shared_ptrI20CompositeInstructionEEb" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Submit the circuit with HTTP POST to QB hardware and poll for results with HTTP GET. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>buffer</strong> – Output location and storage of intermediate results </p></li>
+<li><p><strong>function</strong> – Input circuit in XACC IR format </p></li>
+<li><p><strong>execute_circuit</strong> – Actually send the circuit to the hardware for execution </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk12processInputENSt10shared_ptrI17AcceleratorBufferEENSt6vectorINSt10shared_ptrI20CompositeInstructionEEEE">
+<span id="_CPPv3N4xacc7quantum3qdk12processInputENSt10shared_ptrI17AcceleratorBufferEENSt6vectorINSt10shared_ptrI20CompositeInstructionEEEE"></span><span id="_CPPv2N4xacc7quantum3qdk12processInputENSt10shared_ptrI17AcceleratorBufferEENSt6vectorINSt10shared_ptrI20CompositeInstructionEEEE"></span><span id="xacc::quantum::qdk::processInput__std::shared_ptr:AcceleratorBuffer:.std::vector:std::shared_ptr:CompositeInstruction::"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1aff766a81a72b5b50d78f49977cb21e1e"></span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">processInput</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">shared_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">AcceleratorBuffer</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">buffer</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">shared_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">CompositeInstruction</span></span><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">functions</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk12processInputENSt10shared_ptrI17AcceleratorBufferEENSt6vectorINSt10shared_ptrI20CompositeInstructionEEEE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Converts the circuit to a representation that QB hardware accepts. </p>
+<p>Sets up QB specific metadata, visits XACC IR to construct JSON strings for the circuit and required measurements, then combines both into the HTTP POST request body.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>buffer</strong> – Output location and storage of intermediate results </p></li>
+<li><p><strong>functions</strong> – Input circuit in XACC IR format </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk15processResponseENSt10shared_ptrI17AcceleratorBufferEERKNSt6stringE">
+<span id="_CPPv3N4xacc7quantum3qdk15processResponseENSt10shared_ptrI17AcceleratorBufferEERKNSt6stringE"></span><span id="_CPPv2N4xacc7quantum3qdk15processResponseENSt10shared_ptrI17AcceleratorBufferEERKNSt6stringE"></span><span id="xacc::quantum::qdk::processResponse__std::shared_ptr:AcceleratorBuffer:.ssCR"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a19520520be28e8c7e1d29bd2185b3ca2"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">processResponse</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">shared_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">AcceleratorBuffer</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">buffer</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">response</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk15processResponseENSt10shared_ptrI17AcceleratorBufferEERKNSt6stringE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Handle the response to the initial POST (circuit submission) </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>buffer</strong> – Output location and storage of intermediate results </p></li>
+<li><p><strong>response</strong> – Input the response body returned by the prior POST request </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk16poll_for_resultsEv">
+<span id="_CPPv3N4xacc7quantum3qdk16poll_for_resultsEv"></span><span id="_CPPv2N4xacc7quantum3qdk16poll_for_resultsEv"></span><span id="xacc::quantum::qdk::poll_for_results"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a75685bd2482c93fe74feae2ab6d7ff88"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="kt"><span class="pre">int</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">poll_for_results</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk16poll_for_resultsEv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Poll QB hardware for circuit results. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-protected-functions">Protected Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk4PostERKNSt6stringERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEE">
+<span id="_CPPv3N4xacc7quantum3qdk4PostERKNSt6stringERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEE"></span><span id="_CPPv2N4xacc7quantum3qdk4PostERKNSt6stringERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEE"></span><span id="xacc::quantum::qdk::Post__ssCR.ssCR.ssCR.std::map:ss.ss:"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a69c350b6e4b4affc72d32d0d0b0dae78"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Post</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">url</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">path</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">postStr</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">headers</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">}</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk4PostERKNSt6stringERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>HTTP POST, returning the HTTP status code. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk3GetERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEENSt3mapINSt6stringENSt6stringEEE">
+<span id="_CPPv3N4xacc7quantum3qdk3GetERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEENSt3mapINSt6stringENSt6stringEEE"></span><span id="_CPPv2N4xacc7quantum3qdk3GetERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEENSt3mapINSt6stringENSt6stringEEE"></span><span id="xacc::quantum::qdk::Get__ssCR.ssCR.std::map:ss.ss:.std::map:ss.ss:"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1ad43d85a9706db4196241af46bce92652"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Get</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">url</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">path</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">headers</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">}</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">extraParams</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">}</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk3GetERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEENSt3mapINSt6stringENSt6stringEEE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>HTTP GET, returning the HTTP status code. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk3PutERKNSt6stringERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEE">
+<span id="_CPPv3N4xacc7quantum3qdk3PutERKNSt6stringERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEE"></span><span id="_CPPv2N4xacc7quantum3qdk3PutERKNSt6stringERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEE"></span><span id="xacc::quantum::qdk::Put__ssCR.ssCR.ssCR.std::map:ss.ss:"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a21c9841d7612be7abca4612d429dd320"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Put</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">url</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">path</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">putStr</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">headers</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">}</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk3PutERKNSt6stringERKNSt6stringERKNSt6stringENSt3mapINSt6stringENSt6stringEEE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>HTTP PUT, returning the HTTP status code. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk12resultsReadyERNSt3mapINSt6stringEiEE">
+<span id="_CPPv3N4xacc7quantum3qdk12resultsReadyERNSt3mapINSt6stringEiEE"></span><span id="_CPPv2N4xacc7quantum3qdk12resultsReadyERNSt3mapINSt6stringEiEE"></span><span id="xacc::quantum::qdk::resultsReady__std::map:ss.i:R"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a1b0279801e954c65fb95d95be9487fc1"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">resultsReady</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="kt"><span class="pre">int</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">counts</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk12resultsReadyERNSt3mapINSt6stringEiEE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Polling for circuit execution results via HTTP GET. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>counts</strong> – Output location for shot outcomes </p>
+</dd>
+</dl>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-protected-attributes">Protected Attributes</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk5debugE">
+<span id="_CPPv3N4xacc7quantum3qdk5debugE"></span><span id="_CPPv2N4xacc7quantum3qdk5debugE"></span><span id="xacc::quantum::qdk::debug__b"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1acd52c895b6547cb5413f038bdf4323ed"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">debug</span></span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk5debugE" title="Permalink to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk8qpu_nameE">
+<span id="_CPPv3N4xacc7quantum3qdk8qpu_nameE"></span><span id="_CPPv2N4xacc7quantum3qdk8qpu_nameE"></span><span id="xacc::quantum::qdk::qpu_name__ss"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1aeb1c96e033fb24365303bdaea57bd4db"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">qpu_name</span></span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk8qpu_nameE" title="Permalink to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk5modelE">
+<span id="_CPPv3N4xacc7quantum3qdk5modelE"></span><span id="_CPPv2N4xacc7quantum3qdk5modelE"></span><span id="xacc::quantum::qdk::model__ss"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a97c8aff58abd586a70aa905fc0c4637a"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">model</span></span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk5modelE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Model number. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk7commandE">
+<span id="_CPPv3N4xacc7quantum3qdk7commandE"></span><span id="_CPPv2N4xacc7quantum3qdk7commandE"></span><span id="xacc::quantum::qdk::command__ss"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1aaf1f753c424c55939a18862a53ec70c7"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">command</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;circuit&quot;</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk7commandE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Command. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk5shotsE">
+<span id="_CPPv3N4xacc7quantum3qdk5shotsE"></span><span id="_CPPv2N4xacc7quantum3qdk5shotsE"></span><span id="xacc::quantum::qdk::shots__s"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1acd8316265cb59f1e9ad526e777e2df3a"></span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">shots</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk5shotsE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Number of shots in a cycle. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk9poll_secsE">
+<span id="_CPPv3N4xacc7quantum3qdk9poll_secsE"></span><span id="_CPPv2N4xacc7quantum3qdk9poll_secsE"></span><span id="xacc::quantum::qdk::poll_secs__double"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a630f8a6987cf43bc6cacf9e95e0e9b21"></span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">poll_secs</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk9poll_secsE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Poll seconds. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk8n_qubitsE">
+<span id="_CPPv3N4xacc7quantum3qdk8n_qubitsE"></span><span id="_CPPv2N4xacc7quantum3qdk8n_qubitsE"></span><span id="xacc::quantum::qdk::n_qubits__s"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a420244436d014279389a0a5794204795"></span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">n_qubits</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk8n_qubitsE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Number of qubits. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk4initE">
+<span id="_CPPv3N4xacc7quantum3qdk4initE"></span><span id="_CPPv2N4xacc7quantum3qdk4initE"></span><span id="xacc::quantum::qdk::init__std::vector:uint:"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a560847baa2d3f7898f7b909baf520e01"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">uint</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">init</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="m"><span class="pre">0</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk4initE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Init (vector of qubits, value is the initial state) </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk29use_default_contrast_settingsE">
+<span id="_CPPv3N4xacc7quantum3qdk29use_default_contrast_settingsE"></span><span id="_CPPv2N4xacc7quantum3qdk29use_default_contrast_settingsE"></span><span id="xacc::quantum::qdk::use_default_contrast_settings__b"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a134d93987c2a63feae456ff689f3167a"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">use_default_contrast_settings</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">true</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk29use_default_contrast_settingsE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Contrast thresholds. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk23init_contrast_thresholdE">
+<span id="_CPPv3N4xacc7quantum3qdk23init_contrast_thresholdE"></span><span id="_CPPv2N4xacc7quantum3qdk23init_contrast_thresholdE"></span><span id="xacc::quantum::qdk::init_contrast_threshold__double"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1ac68fc0c9519257f97faab92884b353ea"></span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">init_contrast_threshold</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk23init_contrast_thresholdE" title="Permalink to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk25qubit_contrast_thresholdsE">
+<span id="_CPPv3N4xacc7quantum3qdk25qubit_contrast_thresholdsE"></span><span id="_CPPv2N4xacc7quantum3qdk25qubit_contrast_thresholdsE"></span><span id="xacc::quantum::qdk::qubit_contrast_thresholds__std::map:i.double:"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a085add66b8f97333aa7b1a9ba9abf956"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">int</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="kt"><span class="pre">double</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">qubit_contrast_thresholds</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk25qubit_contrast_thresholdsE" title="Permalink to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk10circuit_idE">
+<span id="_CPPv3N4xacc7quantum3qdk10circuit_idE"></span><span id="_CPPv2N4xacc7quantum3qdk10circuit_idE"></span><span id="xacc::quantum::qdk::circuit_id__uint"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1aa3542270a93508e6ca667d98c1a7c8d1"></span><span class="n"><span class="pre">uint</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">circuit_id</span></span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk10circuit_idE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Id number of last submitted circuit. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk7resultsE">
+<span id="_CPPv3N4xacc7quantum3qdk7resultsE"></span><span id="_CPPv2N4xacc7quantum3qdk7resultsE"></span><span id="xacc::quantum::qdk::results__ss"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a809290e0d890fb7f94479fb61b7228da"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">results</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="s"><span class="pre">&quot;normal&quot;</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk7resultsE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Format for results. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk12poll_retriesE">
+<span id="_CPPv3N4xacc7quantum3qdk12poll_retriesE"></span><span id="_CPPv2N4xacc7quantum3qdk12poll_retriesE"></span><span id="xacc::quantum::qdk::poll_retries__uint"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1ae0062a07e54e75a7da3b7f8a0dccdd5b"></span><span class="n"><span class="pre">uint</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">poll_retries</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk12poll_retriesE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>HTTP poll retries allowed. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk10order_of_mE">
+<span id="_CPPv3N4xacc7quantum3qdk10order_of_mE"></span><span id="_CPPv2N4xacc7quantum3qdk10order_of_mE"></span><span id="xacc::quantum::qdk::order_of_m__std::vector:i:"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1ab56cdff81723e9e064e820f4ed3d4185"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">int</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">order_of_m</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk10order_of_mE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Order of measurements. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk16exclusive_accessE">
+<span id="_CPPv3N4xacc7quantum3qdk16exclusive_accessE"></span><span id="_CPPv2N4xacc7quantum3qdk16exclusive_accessE"></span><span id="xacc::quantum::qdk::exclusive_access__b"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a49982a6f8077b7bad1256a71a8bf9241"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">exclusive_access</span></span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk16exclusive_accessE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>Assume exclusive use of the hardware device. If this flag is set true, the hardware will be assumed to only accept circuits accompanied by an appropriate token. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk22exclusive_access_tokenE">
+<span id="_CPPv3N4xacc7quantum3qdk22exclusive_access_tokenE"></span><span id="_CPPv2N4xacc7quantum3qdk22exclusive_access_tokenE"></span><span id="xacc::quantum::qdk::exclusive_access_token__ss"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a3dc8f1d9c53945b0a52f47185eb2e8f9"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">exclusive_access_token</span></span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk22exclusive_access_tokenE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>The encrypted JSON web token used to authenticate with a hardware device operating in exclusive access mode. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk11http_headerE">
+<span id="_CPPv3N4xacc7quantum3qdk11http_headerE"></span><span id="_CPPv2N4xacc7quantum3qdk11http_headerE"></span><span id="xacc::quantum::qdk::http_header__std::map:ss.ss:"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a4a00e1c3afb0715fddb420922def1fe9"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">map</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">http_header</span></span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk11http_headerE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>The http header sent to the hardware. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4xacc7quantum3qdk6qbjsonE">
+<span id="_CPPv3N4xacc7quantum3qdk6qbjsonE"></span><span id="_CPPv2N4xacc7quantum3qdk6qbjsonE"></span><span id="xacc::quantum::qdk::qbjson__ss"></span><span class="target" id="classxacc_1_1quantum_1_1qdk_1a1352daa0862a44d4384348b052c4eb2b"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">qbjson</span></span></span><a class="headerlink" href="#_CPPv4N4xacc7quantum3qdk6qbjsonE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>The JSON string sent to the hardware. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="classqristal_1_1vqee_1_1VqeOpt.html" class="btn btn-neutral float-left" title="Class VqeOpt" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="classxacc_1_1quantum_1_1visitor.html" class="btn btn-neutral float-right" title="Class visitor" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright Quantum Brilliance Pty Ltd.</p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

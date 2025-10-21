@@ -15,7 +15,7 @@ Directory backends
 Subdirectories
 --------------
 
-- :ref:`dir_core_include_qristal_core_backends_qb_hardware`
+- :ref:`dir_core_include_qristal_core_backends_hardware`
 
 
 

@@ -36,7 +36,12 @@ Directories
 .. toctree::
    :maxdepth: 5
 
-   dir_core_include_qristal_core_backends_qb_hardware.rst
+   dir_core_include_qristal_core_backends_hardware.rst
+
+.. toctree::
+   :maxdepth: 5
+
+   dir_core_include_qristal_core_backends_hardware_qb.rst
 
 .. toctree::
    :maxdepth: 5
@@ -170,12 +175,7 @@ Files
 .. toctree::
    :maxdepth: 5
 
-   file_core_include_qristal_core_backends_qb_hardware_qb_qpu.hpp.rst
-
-.. toctree::
-   :maxdepth: 5
-
-   file_core_include_qristal_core_backends_qb_hardware_qb_visitor.hpp.rst
+   file_core_include_qristal_core_backends_hardware_qb_qdk.hpp.rst
 
 .. toctree::
    :maxdepth: 5
@@ -206,6 +206,21 @@ Files
    :maxdepth: 5
 
    file_core_include_qristal_core_thread_pool.hpp.rst
+
+.. toctree::
+   :maxdepth: 5
+
+   file_core_include_qristal_core_backends_hardware_qb_visitor.hpp.rst
+
+.. toctree::
+   :maxdepth: 5
+
+   file_core_include_qristal_core_backends_hardware_qb_visitor_ACZ.hpp.rst
+
+.. toctree::
+   :maxdepth: 5
+
+   file_core_include_qristal_core_backends_hardware_qb_visitor_CZ.hpp.rst
 
 .. toctree::
    :maxdepth: 5

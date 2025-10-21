@@ -1,0 +1,26 @@
+.. _exhale_class_classxacc_1_1quantum_1_1qdk:
+
+Class qdk
+=========
+
+- Defined in :ref:`file_core_include_qristal_core_backends_hardware_qb_qdk.hpp`
+
+
+Inheritance Relationships
+-------------------------
+
+Base Type
+*********
+
+- ``public RemoteAccelerator``
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: xacc::quantum::qdk
+   :project: My Project
+   :members:
+   :protected-members:
+   :undoc-members:

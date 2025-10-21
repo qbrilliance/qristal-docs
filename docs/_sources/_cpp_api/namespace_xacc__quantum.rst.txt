@@ -17,6 +17,10 @@ Classes
 -------
 
 
-- :ref:`exhale_class_classxacc_1_1quantum_1_1qb__qpu`
+- :ref:`exhale_class_classxacc_1_1quantum_1_1qdk`
 
-- :ref:`exhale_class_classxacc_1_1quantum_1_1qb__visitor`
+- :ref:`exhale_class_classxacc_1_1quantum_1_1visitor`
+
+- :ref:`exhale_class_classxacc_1_1quantum_1_1visitor__ACZ`
+
+- :ref:`exhale_class_classxacc_1_1quantum_1_1visitor__CZ`

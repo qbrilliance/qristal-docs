@@ -33,6 +33,8 @@ Includes
 
 - ``map``
 
+- ``mutex``
+
 - ``qristal/core/circuit_language.hpp``
 
 - ``qristal/core/cmake_variables.hpp``
